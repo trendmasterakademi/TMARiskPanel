@@ -66,4 +66,4 @@ Because position sizing is a *pre-trade decision aid*. Shipping it as an indicat
 ---
 
 **Trend Master Akademi** — algorithmic trading systems for MetaTrader, TradingView and NinjaTrader.
-📫 [info@trendmasterakademi.com](mailto:info@trendmasterakademi.com) · [Upwork](https://www.upwork.com/freelancers/trendmasterakademi) · [TradingView](https://www.tradingview.com/u/trendmastera/) · [MQL5](https://www.mql5.com/en/users/mehmetmrt73)
+📫 [info@trendmasterakademi.com](mailto:info@trendmasterakademi.com) · [Upwork](https://www.upwork.com/freelancers/trendmasterakademi) · [TradingView](https://www.tradingview.com/u/trendmastera/) · [MQL5](https://www.mql5.com/en/users/trendmasterakademi)
